@@ -135,6 +135,7 @@
 - [heyano](https://github.com/realwagmi/anon-integration-guide)
 - [mysuperagent](https://github.com/morpheusais/mysuperagent): a developer-focused platform that enables building, testing, and deploying ai agents
 - [gensyn.ai](https://www.gensyn.ai/testnet) and [rl-swarm](https://github.com/gensyn-ai/rl-swarm): "the network for machine intelligence"
+- [shbeeb chain](https://github.com/shbeebsloan-cyber/shbeeb-chain): a proof-of-work chain whose miners train a shared language model; training work is verified by random re-computation with exact integer math, and passing trainers earn 25% of block rewards
 - [coinbase's agentkit](https://github.com/coinbase/agentkit)
 - [aether framework](https://github.com/AetherFrameworkAI/aether-framework)
 - [intent.kit](https://github.com/crestalnetwork/intentkit)
